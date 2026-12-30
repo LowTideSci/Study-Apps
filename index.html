@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Study apps</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6f4ef,#14130f);--card:light-dark(#fff,#1f1d18);--ink:light-dark(#1b1a17,#f1eee6);--mute:light-dark(#66625a,#a8a397);--accent:light-dark(#8e1b35,#ff8aa3);--line:light-dark(#e4e0d6,#34312a)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Atkinson Hyperlegible",system-ui,sans-serif}
+main{max-width:760px;margin:0 auto;padding:48px 20px 64px}
+h1{font-size:clamp(34px,7vw,48px);line-height:1.05;margin:0 0 8px}
+p.lead{color:var(--mute);margin:0 0 32px}
+a.app{display:block;background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:20px 22px;margin-bottom:14px;color:inherit;text-decoration:none}
+a.app:hover,a.app:focus-visible{border-color:var(--accent);outline:none}
+a.app h2{margin:0 0 4px;font-size:24px;color:var(--accent)}
+a.app p{margin:0;color:var(--mute)}
+.soon{border:1.5px dashed var(--line);border-radius:18px;padding:20px 22px;color:var(--mute)}
+footer{margin-top:40px;font-size:14px;color:var(--mute)}
+</style>
+</head>
+<body>
+<main>
+<h1>Study apps</h1>
+<p class="lead">Practice tools for university courses. Free to use, no account needed. Your progress saves in this browser on this device.</p>
+<a class="app" href="stats/">
+<h2>BioStats Practice</h2>
+<p>Intro biostatistics practice: t-tests, ANOVA, chi-square, regression and more. New numbers every time, worked answers, formulas and stats tables built in.</p>
+</a>
+<div class="soon">Japanese practice: coming soon.</div>
+</main>
+</body>
+</html>
