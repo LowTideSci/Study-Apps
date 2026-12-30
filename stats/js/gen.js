@@ -25,11 +25,11 @@
 
   /* ===================================================== BASICS */
   const CI_CTX = [
-    { sp: 'little brown bats', m: 'weight', u: 'g', lo: 6, hi: 12, place: 'Sackville, NB' },
-    { sp: 'brook trout', m: 'fork length', u: 'cm', lo: 15, hi: 35, place: 'the Tantramar River' },
-    { sp: 'eastern chipmunks', m: 'body mass', u: 'g', lo: 80, hi: 130, place: 'Waterfowl Park' },
+    { sp: 'little brown bats', m: 'weight', u: 'g', lo: 6, hi: 12, place: 'a rural field site' },
+    { sp: 'brook trout', m: 'fork length', u: 'cm', lo: 15, hi: 35, place: 'a local river' },
+    { sp: 'eastern chipmunks', m: 'body mass', u: 'g', lo: 80, hi: 130, place: 'a city park' },
     { sp: 'blue mussels', m: 'shell length', u: 'mm', lo: 30, hi: 70, place: 'the Bay of Fundy' },
-    { sp: 'red maple seedlings', m: 'height', u: 'cm', lo: 10, hi: 30, place: 'a clear-cut near Dorchester' },
+    { sp: 'red maple seedlings', m: 'height', u: 'cm', lo: 10, hi: 30, place: 'a recent clear-cut' },
     { sp: 'black-capped chickadees', m: 'wing chord', u: 'mm', lo: 60, hi: 68, place: 'campus feeders' }];
   Q.desc = {
     name: 'Descriptive stats + confidence limits', group: 'Basics', formula: 'desc', tables: ['t'],
@@ -82,7 +82,7 @@
 
   /* ===================================================== t-TESTS */
   const ONE_CTX = [
-    { pop: 'black-capped chickadees wintering in Sackville', m: 'body mass', u: 'g', mu0: 11, sd: [0.6, 1.2], dp: 2 },
+    { pop: 'black-capped chickadees wintering at backyard feeders', m: 'body mass', u: 'g', mu0: 11, sd: [0.6, 1.2], dp: 2 },
     { pop: 'brook trout from a stream below a mine', m: 'fork length', u: 'cm', mu0: 22, sd: [2, 4], dp: 1 },
     { pop: 'harbour seals from the Bay of Fundy', m: 'blubber thickness', u: 'mm', mu0: 35, sd: [3, 6], dp: 1 },
     { pop: 'sugar maple leaves from an urban park', m: 'leaf area', u: 'cm²', mu0: 120, sd: [10, 20], dp: 1 }];
@@ -112,7 +112,7 @@
   };
 
   const T2_CTX = [
-    { a: 'Ringneck', b: 'Smooth green', what: 'snakes caught in the Waterfowl Park', m: 'weight', u: 'g', lo: 15, hi: 40, sd: [3, 6] },
+    { a: 'Ringneck', b: 'Smooth green', what: 'snakes caught in a city park', m: 'weight', u: 'g', lo: 15, hi: 40, sd: [3, 6] },
     { a: 'Female', b: 'Male', what: 'winter flounder', m: 'weight', u: 'g', lo: 250, hi: 400, sd: [25, 45] },
     { a: 'Pond A', b: 'Pond B', what: 'green frogs', m: 'snout-vent length', u: 'mm', lo: 55, hi: 80, sd: [4, 7] },
     { a: 'Forest', b: 'Field', what: 'deer mice', m: 'body mass', u: 'g', lo: 16, hi: 24, sd: [1.2, 2.5] },
