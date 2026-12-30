@@ -7,6 +7,9 @@ JP.lesson({
   title: "L5 Food & drink",
   short: "Food",
 
+  // New kanji taught in this lesson (the app adds them to the learned list)
+  kanji: "魚肉卵水食飲",
+
   // Vocabulary, one per line: japanese|english|lesson
   vocab: `
 たべもの|food|5

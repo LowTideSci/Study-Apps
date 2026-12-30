@@ -7,6 +7,7 @@ const JP = {
   titles() { return Object.fromEntries(this.lessons.map(l => [l.n, l.title])); },
   shorts() { return Object.fromEntries(this.lessons.map(l => [l.n, l.short])); },
   nums() { return this.lessons.map(l => l.n); },
+  kanji() { return [...new Set(this.lessons.flatMap(l => [...(l.kanji || "")]))].join(""); },
   max() { return Math.max(...this.nums()); },
   range() { const n = this.nums(); return n.length ? Math.min(...n) + "–" + Math.max(...n) : ""; },
 };

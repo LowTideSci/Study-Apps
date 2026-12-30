@@ -1,7 +1,7 @@
 /* Shared content for all lessons: word pools, word groups, exam material.
    Lesson-specific content lives in lessons/<course>/lesson-NN.js */
-// Kanji learned so far. Kanji must always be written as {漢字|reading} so furigana and speech work.
-const KANJI_LEARNED = "魚肉卵水食飲大小新古";
+// Kanji learned so far, collected from each lesson file's "kanji" line. Kanji must always be written as {漢字|reading} so furigana and speech work.
+const KANJI_LEARNED = JP.kanji(); // built from the lesson files
 
 const LESSONS = JP.titles(); // built from the lesson files
 

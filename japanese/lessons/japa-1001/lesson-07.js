@@ -7,6 +7,9 @@ JP.lesson({
   title: "L7 My home",
   short: "Home",
 
+  // New kanji taught in this lesson (the app adds them to the learned list)
+  kanji: "大小新古",
+
   // Vocabulary, one per line: japanese|english|lesson
   vocab: `
 いえ|house / home|7

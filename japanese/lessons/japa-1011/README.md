@@ -10,6 +10,7 @@ JP.lesson({
   course: "JAPA 1011",
   title: "L9 ...",
   short: "...",
+  kanji: "",   // new kanji taught in this lesson, e.g. "行来"
   vocab: `
 にほんご|english|9
 `,
@@ -23,4 +24,4 @@ After adding a file, add one line to `japanese/index.html` with the other lesson
 <script src="lessons/japa-1011/lesson-09.js"></script>
 ```
 
-New lessons switch on automatically for anyone who has used the app before.
+New kanji in a lesson's `kanji` line are added to the app's learned list automatically. New lessons switch on automatically for anyone who has used the app before.
