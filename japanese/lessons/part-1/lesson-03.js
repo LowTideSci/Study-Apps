@@ -1,9 +1,9 @@
-/* JAPA 1001 · L3 About me
+/* Part 1 · L3 About me
    Lesson data for the Japanese practice app. Every entry keeps its lesson number.
    Kanji must be written as {漢字|reading}. No romaji. */
 JP.lesson({
   n: 3,
-  course: "JAPA 1001",
+  course: "Part 1",
   title: "L3 About me",
   short: "About me",
 

@@ -1,9 +1,9 @@
-/* JAPA 1001 · L5 Food & drink
+/* Part 1 · L5 Food & drink
    Lesson data for the Japanese practice app. Every entry keeps its lesson number.
    Kanji must be written as {漢字|reading}. No romaji. */
 JP.lesson({
   n: 5,
-  course: "JAPA 1001",
+  course: "Part 1",
   title: "L5 Food & drink",
   short: "Food",
 

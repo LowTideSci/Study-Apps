@@ -3817,7 +3817,7 @@ a.mode,a.ltab{text-decoration:none;text-align:center;display:inline-block}
 </div>
 </main>
 
-<div class="wrap"><p class="foot">Built from the Biol 2101 Lecture 1–15 slides with your handwritten notes (Lectures 1–13), the final formula sheet, the prof's practice questions and answers (final, competition, predation), the exam outline, your course quizzes and your Midterm 1 and 2 papers. Includes a searchable glossary and a page connecting the topics. Fall 2026. Your progress, drafts and checked outcomes are saved in this browser.</p></div>
+<div class="wrap"><p class="foot">Built from the Lecture 1–15 slides with your handwritten notes (Lectures 1–13), the final formula sheet, the prof's practice questions and answers (final, competition, predation), the exam outline, your course quizzes and your Midterm 1 and 2 papers. Includes a searchable glossary and a page connecting the topics. Fall 2026. Your progress, drafts and checked outcomes are saved in this browser.</p></div>
 <script>
 /* Calculation generators: each call returns a fresh problem with new numbers.
    Shape: {l, title, q (html), parts:[{label, type:'num'|'choice', ans, options?, tol?, abs?}], work (html)} */
@@ -5271,7 +5271,7 @@ const CONCEPTS = [{"l":"L1","t":"mc","q":"Who coined the term \"ecology\", and w
   }
   function gradePrompt(q, ans) {
     const kind = q.sec ? SECNAME[q.sec] : 'Written part of a graph or calculation question';
-    return 'You are marking an answer on a third-year undergraduate Ecology exam (Biol 2101, a Canadian university). Mark the way the course professor would: fair and generous with correct ideas in the student\'s own words, part marks to the nearest 0.5, no marks for vague, irrelevant or wrong statements, no extra credit for length. The prof\'s instructions to students: answer only what is asked, and if asked for N examples only the first N count.\n\n' +
+    return 'You are marking an answer on a third-year undergraduate Ecology exam (a Canadian university). Mark the way the course professor would: fair and generous with correct ideas in the student\'s own words, part marks to the nearest 0.5, no marks for vague, irrelevant or wrong statements, no extra credit for length. The prof\'s instructions to students: answer only what is asked, and if asked for N examples only the first N count.\n\n' +
       'SECTION: ' + kind + '\nQUESTION (' + q.m + ' mark' + (q.m > 1 ? 's' : '') + '): ' + q.q + '\n\n' +
       (q.pts && q.pts.length ? 'MARKING GUIDE (main credit-worthy ideas):\n- ' + q.pts.join('\n- ') + '\n\n' : '') +
       'MODEL ANSWER: ' + q.a + '\n\n' + (q.l ? 'COURSE NOTES FOR THIS LECTURE (reference only):\n' + notesFor(q.l, q.m >= 6 ? 5000 : 2500) + '\n\n' : '') +
@@ -5302,7 +5302,7 @@ const CONCEPTS = [{"l":"L1","t":"mc","q":"Who coined the term \"ecology\", and w
       sec === 'sa' ? 'a short answer question worth 6 marks with 2–4 explicit parts (e.g., explain X, give an example, discuss evidence), answerable in a box about half a page' :
       sec === 'design' ? 'an integrative "design a study" question worth 12 marks: the student must make predictions based on course concepts, then describe how to set up and carry out an experiment (treatments, controls, replication, randomization, measurements) to test them' :
       'an integrative essay question worth 20 marks asking the student to discuss interactions across levels of ecological organization (individuals, populations, communities, ecosystems), centred on this lecture but drawing on the whole course; about 1.5 pages';
-    const prompt = 'You write exam questions for Biol 2101 Ecology at a Canadian university (third year). The professor\'s style: clear, direct questions about core concepts, named examples from lecture (e.g., Paine\'s Pisaster, Gause\'s Paramecium, Sousa\'s boulders), graphs and formulas from class.\n\nWrite ONE new question: ' + spec + '.\nBase it only on these lecture notes (' + (LECNAME[l] || l) + '). Focus on: ' + topic + '.\nDo not repeat these existing questions:\n' + (avoid || '(none)') + '\n\nLECTURE NOTES:\n' + notesFor(l, 7000) + '\n\nReturn ONLY JSON, no other text: ' +
+    const prompt = 'You write exam questions for a third-year Ecology course at a Canadian university. The professor\'s style: clear, direct questions about core concepts, named examples from lecture (e.g., Paine\'s Pisaster, Gause\'s Paramecium, Sousa\'s boulders), graphs and formulas from class.\n\nWrite ONE new question: ' + spec + '.\nBase it only on these lecture notes (' + (LECNAME[l] || l) + '). Focus on: ' + topic + '.\nDo not repeat these existing questions:\n' + (avoid || '(none)') + '\n\nLECTURE NOTES:\n' + notesFor(l, 7000) + '\n\nReturn ONLY JSON, no other text: ' +
       (sec === 'mc' ? '{"q": "<question>", "o": ["<a>", "<b>", "<c>", "<d>", "<e>"], "a": <index 0-4 of the correct option>, "e": "<one or two sentence explanation>"}' : '{"q": "<question>", "a": "<model answer>", "pts": ["<marking point>", ...]}' + ' with about ' + Math.min(m, 12) + ' marking points.');
     const btn = $('qai'); btn.disabled = true; const old = btn.textContent; btn.textContent = 'Writing a question…';
     try {

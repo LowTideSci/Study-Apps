@@ -13,4 +13,4 @@ Each app is plain HTML, CSS and JavaScript with no build step. Open `index.html`
 
 ## Japanese lessons
 
-Each lesson is its own file in `japanese/lessons/`: lessons 1 to 8 in `japa-1001/`, lessons 9 onward in `japa-1011/`. Shared word pools and exam material are in `japanese/js/content.js`, and the app itself is `japanese/js/app.js`.
+Each lesson is its own file in `japanese/lessons/`: lessons 1 to 8 in `part-1/`, lessons 9 onward in `part-2/`. Shared word pools and exam material are in `japanese/js/content.js`, and the app itself is `japanese/js/app.js`.

@@ -1,9 +1,9 @@
-/* JAPA 1001 · L6 Where do you eat?
+/* Part 1 · L6 Where do you eat?
    Lesson data for the Japanese practice app. Every entry keeps its lesson number.
    Kanji must be written as {漢字|reading}. No romaji. */
 JP.lesson({
   n: 6,
-  course: "JAPA 1001",
+  course: "Part 1",
   title: "L6 Where do you eat?",
   short: "Eating out",
 

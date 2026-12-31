@@ -1,9 +1,9 @@
-/* JAPA 1001 · L2 Classroom language
+/* Part 1 · L2 Classroom language
    Lesson data for the Japanese practice app. Every entry keeps its lesson number.
    Kanji must be written as {漢字|reading}. No romaji. */
 JP.lesson({
   n: 2,
-  course: "JAPA 1001",
+  course: "Part 1",
   title: "L2 Classroom language",
   short: "Classroom",
 

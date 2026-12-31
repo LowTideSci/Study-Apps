@@ -1,9 +1,9 @@
-/* JAPA 1001 · L4 Family
+/* Part 1 · L4 Family
    Lesson data for the Japanese practice app. Every entry keeps its lesson number.
    Kanji must be written as {漢字|reading}. No romaji. */
 JP.lesson({
   n: 4,
-  course: "JAPA 1001",
+  course: "Part 1",
   title: "L4 Family",
   short: "Family",
 

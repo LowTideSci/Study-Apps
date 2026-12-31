@@ -234,7 +234,7 @@
   function showHome() {
     view = 'home'; setTop(); document.title = 'BioStats Practice';
     const tot = Object.values(prog.sec).reduce((a, s) => [a[0] + s.att, a[1] + s.cor], [0, 0]);
-    $('#main').innerHTML = `<div class="card" style="margin-bottom:14px"><div class="grp">Fall 2026 · Biology 2701</div><h2 style="margin:2px 0 6px;font-size:30px">Pick a test to practise</h2>
+    $('#main').innerHTML = `<div class="card" style="margin-bottom:14px"><div class="grp">Fall 2026 · Intro biostatistics</div><h2 style="margin:2px 0 6px;font-size:30px">Pick a test to practise</h2>
       <p class="mute" style="margin:0">Every question uses new numbers but the same method as the midterms. Open <b>Formulas</b> and <b>Tables</b> from the top bar at any time. ${tot[0] ? `So far: ${tot[1]} of ${tot[0]} parts right on the first try.` : ''}</p>
       <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px"><button class="pri" data-go="mix">🔀 Mixed practice</button><button data-go="exam">⏱ Practice exam</button><button data-go="which">"Which test?" drill</button></div></div>` +
       GROUPS.map(gr => `<h3 style="margin:18px 4px 8px">${gr}</h3><div class="grid">${KEYS.filter(k => GEN[k].group === gr).map(k => { const a = acc(k); return `<button class="tile" data-go="${k}"><b>${GEN[k].name}</b><span>${a == null ? 'Not tried yet' : a + '% right first try'}</span>${a == null ? '' : `<div class="bar"><i style="width:${a}%"></i></div>`}</button>`; }).join('')}</div>`).join('');
